@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>C-Quest: The Chapter Masterclass</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .chapter-number { color: var(--neon-green); font-family: 'Orbitron'; font-size: 1.2rem; margin-bottom: 5px; }
+        .practice-card { background: rgba(157, 80, 187, 0.05); border: 1px dashed var(--accent-purple); padding: 25px; border-radius: 15px; }
+        .practice-list li { margin: 15px 0; font-size: 1.1rem; display: flex; align-items: center; gap: 10px; }
+        .practice-list li::before { content: '🚀'; }
+    </style>
+</head>
+<body>
+
+    <!-- CHAPTER 1 -->
+    <div class="page">
+        <div class="chapter-number">Chapter 1</div>
+        <h1 class="topic-header">Your First C Program</h1>
+        <h2>Write Your First Program</h2>
+        <p class="narrator-box" style="font-style: normal;">Learn the basic structure of a C program and understand how code works step by step.</p>
+
+        <div class="on-screen">Code Example</div>
+        <pre>
+<span class="keyword">#include</span> <span class="string">&lt;stdio.h&gt;</span>
+
+<span class="type">int</span> <span class="function">main</span>() {
+    <span class="function">printf</span>(<span class="string">"Hello, World!"</span>);
+    <span class="keyword">return</span> <span class="type">0</span>;
+}</pre>
+
+        <div class="visual-cue" style="background: #000; color: var(--neon-green); font-family: 'JetBrains Mono';">
+            Output: Hello, World!
+        </div>
+
+        <div class="card">
+            <h3 style="color: var(--neon-blue);">Explanation Points</h3>
+            <ul style="list-style: none;">
+                <li>🔹 <strong>#include &lt;stdio.h&gt;</strong> → Used for input and output</li>
+                <li>🔹 <strong>int main()</strong> → Starting point of program execution</li>
+                <li>🔹 <strong>printf()</strong> → Displays output on screen</li>
+                <li>🔹 <strong>return 0</strong> → Ends the program</li>
+            </ul>
+        </div>
+        <footer>
+            <span>C-Quest Chapter 1</span>
+            <span>Page 1 of 8</span>
+        </footer>
+    </div>
+
+    <!-- CHAPTER 2 -->
+    <div class="page">
+        <div class="chapter-number">Chapter 2</div>
+        <h1 class="topic-header">Variables & Data Types</h1>
+        <h2>Store Data Using Variables</h2>
+        <p class="narrator-box" style="font-style: normal;">Variables are used to store information like numbers, characters, and decimal values.</p>
+
+        <div class="on-screen">Code Example</div>
+        <pre>
+<span class="keyword">#include</span> <span class="string">&lt;stdio.h&gt;</span>
+
+<span class="type">int</span> <span class="function">main</span>() {
+    <span class="type">int</span> age = <span class="type">20</span>;
+    <span class="type">float</span> marks = <span class="type">85.5</span>;
+    <span class="type">char</span> grade = <span class="string">'A'</span>;
+
+    <span class="function">printf</span>(<span class="string">"Age: %d\n"</span>, age);
+    <span class="function">printf</span>(<span class="string">"Marks: %.1f\n"</span>, marks);
+    <span class="function">printf</span>(<span class="string">"Grade: %c"</span>, grade);
+
+    <span class="keyword">return</span> <span class="type">0</span>;
+}</pre>
+
+        <div class="on-screen">Data Types Table</div>
+        <table>
+            <tr><th>Data Type</th><th>Description</th></tr>
+            <tr><td>int</td><td>Stores integer values</td></tr>
+            <tr><td>float</td><td>Stores decimal values</td></tr>
+            <tr><td>char</td><td>Stores single characters</td></tr>
+            <tr><td>double</td><td>Stores large decimal values</td></tr>
+        </table>
+        <footer>
+            <span>C-Quest Chapter 2</span>
+            <span>Page 2 of 8</span>
+        </footer>
+    </div>
+
+    <!-- CHAPTER 3 -->
+    <div class="page">
+        <div class="chapter-number">Chapter 3</div>
+        <h1 class="topic-header">Input & Output</h1>
+        <h2>Take Input From Users</h2>
+        <p class="narrator-box" style="font-style: normal;">Learn how to interact with users using input and output functions.</p>
+
+        <div class="on-screen">Code Example</div>
+        <pre>
+<span class="keyword">#include</span> <span class="string">&lt;stdio.h&gt;</span>
+
+<span class="type">int</span> <span class="function">main</span>() {
+    <span class="type">int</span> number;
+
+    <span class="function">printf</span>(<span class="string">"Enter a number: "</span>);
+    <span class="function">scanf</span>(<span class="string">"%d"</span>, &number);
+
+    <span class="function">printf</span>(<span class="string">"You entered: %d"</span>, number);
+
+    <span class="keyword">return</span> <span class="type">0</span>;
+}</pre>
+
+        <div class="on-screen">Functions Table</div>
+        <table>
+            <tr><th>Function</th><th>Purpose</th></tr>
+            <tr><td>printf()</td><td>Display output</td></tr>
+            <tr><td>scanf()</td><td>Take input</td></tr>
+        </table>
+        <footer>
+            <span>C-Quest Chapter 3</span>
+            <span>Page 3 of 8</span>
+        </footer>
+    </div>
+
+    <!-- CHAPTER 4 -->
+    <div class="page">
+        <div class="chapter-number">Chapter 4</div>
+        <h1 class="topic-header">Operators in C</h1>
+        <h2>Perform Calculations Using Operators</h2>
+        <p class="narrator-box" style="font-style: normal;">Operators are symbols used to perform mathematical operations in C.</p>
+
+        <div class="on-screen">Operators Table</div>
+        <table>
+            <tr><th>Operator</th><th>Meaning</th></tr>
+            <tr><td>+</td><td>Addition</td></tr>
+            <tr><td>-</td><td>Subtraction</td></tr>
+            <tr><td>*</td><td>Multiplication</td></tr>
+            <tr><td>/</td><td>Division</td></tr>
+            <tr><td>%</td><td>Modulus (Remainder)</td></tr>
+        </table>
+
+        <div class="on-screen">Example</div>
+        <pre>
+<span class="keyword">#include</span> <span class="string">&lt;stdio.h&gt;</span>
+
+<span class="type">int</span> <span class="function">main</span>() {
+    <span class="type">int</span> a = <span class="type">10</span>, b = <span class="type">5</span>;
+
+    <span class="function">printf</span>(<span class="string">"Addition: %d\n"</span>, a + b);
+    <span class="function">printf</span>(<span class="string">"Subtraction: %d\n"</span>, a - b);
+
+    <span class="keyword">return</span> <span class="type">0</span>;
+}</pre>
+        <footer>
+            <span>C-Quest Chapter 4</span>
+            <span>Page 4 of 8</span>
+        </footer>
+    </div>
+
+    <!-- CHAPTER 5 -->
+    <div class="page">
+        <div class="chapter-number">Chapter 5</div>
+        <h1 class="topic-header">Conditional Statements</h1>
+        <h2>Make Decisions in Programs</h2>
+        <p class="narrator-box" style="font-style: normal;">Conditional statements help programs decide what action to perform based on conditions.</p>
+
+        <div class="on-screen">if Statement Example</div>
+        <pre>
+<span class="keyword">#include</span> <span class="string">&lt;stdio.h&gt;</span>
+
+<span class="type">int</span> <span class="function">main</span>() {
+    <span class="type">int</span> age = <span class="type">18</span>;
+
+    <span class="keyword">if</span>(age >= <span class="type">18</span>) {
+        <span class="function">printf</span>(<span class="string">"You can vote"</span>);
+    }
+
+    <span class="keyword">return</span> <span class="type">0</span>;
+}</pre>
+
+        <div class="on-screen" style="margin-top: 40px;">if-else Example</div>
+        <pre>
+<span class="keyword">if</span>(number % <span class="type">2</span> == <span class="type">0</span>) {
+    <span class="function">printf</span>(<span class="string">"Even Number"</span>);
+} <span class="keyword">else</span> {
+    <span class="function">printf</span>(<span class="string">"Odd Number"</span>);
+}</pre>
+        <footer>
+            <span>C-Quest Chapter 5</span>
+            <span>Page 5 of 8</span>
+        </footer>
+    </div>
+
+    <!-- CHAPTER 6 -->
+    <div class="page">
+        <div class="chapter-number">Chapter 6</div>
+        <h1 class="topic-header">Loops in C</h1>
+        <h2>Repeat Tasks Automatically</h2>
+        <p class="narrator-box" style="font-style: normal;">Loops are used to repeat code multiple times without writing it again and again.</p>
+
+        <div class="on-screen">for Loop Example</div>
+        <pre>
+<span class="keyword">#include</span> <span class="string">&lt;stdio.h&gt;</span>
+
+<span class="type">int</span> <span class="function">main</span>() {
+    <span class="type">int</span> i;
+    <span class="keyword">for</span>(i = <span class="type">1</span>; i <= <span class="type">5</span>; i++) {
+        <span class="function">printf</span>(<span class="string">"%d\n"</span>, i);
+    }
+    <span class="keyword">return</span> <span class="type">0</span>;
+}</pre>
+
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 40px;">
+            <div class="card">
+                <h3 style="color: var(--neon-blue);">while Loop Syntax</h3>
+                <pre style="padding: 10px; font-size: 0.8rem;">
+<span class="keyword">while</span>(condition) {
+    <span class="comment">// code</span>
+}</pre>
+            </div>
+            <div class="card">
+                <h3 style="color: var(--neon-blue);">do-while Syntax</h3>
+                <pre style="padding: 10px; font-size: 0.8rem;">
+<span class="keyword">do</span> {
+    <span class="comment">// code</span>
+} <span class="keyword">while</span>(condition);</pre>
+            </div>
+        </div>
+        <footer>
+            <span>C-Quest Chapter 6</span>
+            <span>Page 6 of 8</span>
+        </footer>
+    </div>
+
+    <!-- PRACTICE SECTION -->
+    <div class="page">
+        <h1 class="topic-header" style="text-align: center;">Practice Challenges</h1>
+        <div class="practice-card">
+            <h2 style="color: var(--neon-green); text-align: center; margin-bottom: 40px;">Sharpen Your Skills ⚔️</h2>
+            <ul class="practice-list" style="list-style: none;">
+                <li>Print your name on the screen</li>
+                <li>Add two numbers taken from the user</li>
+                <li>Check if a number is even or odd</li>
+                <li>Print numbers from 1 to 10 using a loop</li>
+                <li>Create a simple calculator (+, -, *, /)</li>
+            </ul>
+        </div>
+        <div class="narrator-box" style="margin-top: 60px; text-align: center;">
+            "Practice makes perfect! Try these challenges in your IDE to become a C-Master."
+        </div>
+        <footer>
+            <span>Final Practice</span>
+            <span>Page 7 of 8</span>
+        </footer>
+    </div>
+
+</body>
+</html>
